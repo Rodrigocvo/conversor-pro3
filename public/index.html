@@ -1,0 +1,136 @@
+
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>CONVERSOR PRO</title>
+  <meta name="theme-color" content="#14161A"/>
+  <link rel="icon" href="./icon.png"/>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <button id="menuBtn" class="icon-btn" aria-label="menu">☰</button>
+    <h1>CONVERSOR <b>PRO</b></h1>
+    <button id="editBtn" class="icon-btn" aria-label="editar">✎</button>
+  </header>
+
+  <div class="updated" id="updatedTxt">Atualizado: —</div>
+
+  <!-- BASE (BRL) -->
+  <section class="base-row">
+    <div class="left">
+      <img id="baseFlag" class="flag" src="https://flagcdn.com/w40/br.png" alt="BR"/>
+      <div class="code">
+        <span class="label">BRL</span>
+        <span class="arrow">▾</span>
+      </div>
+    </div>
+    <input id="baseAmount" type="text" inputmode="decimal" value="1"/>
+  </section>
+
+  <!-- LISTA (USD + CRIPTOS) -->
+  <section id="list" class="list">
+    <div class="row">
+      <div class="left">
+        <img class="flag" src="https://flagcdn.com/w40/us.png" alt="US"/>
+        <div class="code"><span class="label">USD</span><span class="arrow">▾</span></div>
+      </div>
+      <div class="value" id="val-USD">—</div>
+      <button class="spark">📈</button>
+    </div>
+
+    <div class="row">
+      <div class="left">
+        <img class="crypto" src="https://cryptologos.cc/logos/bitcoin-btc-logo.png?v=032" alt="BTC"/>
+        <div class="code"><span class="label">BTC</span></div>
+      </div>
+      <div class="value" id="val-BTC">—</div>
+      <button class="spark">📈</button>
+    </div>
+
+    <div class="row">
+      <div class="left">
+        <img class="crypto" src="https://cryptologos.cc/logos/ethereum-eth-logo.png?v=032" alt="ETH"/>
+        <div class="code"><span class="label">ETH</span></div>
+      </div>
+      <div class="value" id="val-ETH">—</div>
+      <button class="spark">📈</button>
+    </div>
+
+    <div class="row">
+      <div class="left">
+        <img class="crypto" src="https://cryptologos.cc/logos/solana-sol-logo.png?v=032" alt="SOL"/>
+        <div class="code"><span class="label">SOL</span></div>
+      </div>
+      <div class="value" id="val-SOL">—</div>
+      <button class="spark">📈</button>
+    </div>
+
+    <div class="row">
+      <div class="left">
+        <img class="crypto" src="https://cryptologos.cc/logos/polygon-matic-logo.png?v=032" alt="MATIC"/>
+        <div class="code"><span class="label">MATIC</span></div>
+      </div>
+      <div class="value" id="val-MATIC">—</div>
+      <button class="spark">📈</button>
+    </div>
+
+    <div class="row">
+      <div class="left">
+        <img class="crypto" src="https://cryptologos.cc/logos/binance-coin-bnb-logo.png?v=032" alt="BNB"/>
+        <div class="code"><span class="label">BNB</span></div>
+      </div>
+      <div class="value" id="val-BNB">—</div>
+      <button class="spark">📈</button>
+    </div>
+
+    <button class="add-btn"><span class="plus">＋</span> Adicionar moeda</button>
+  </section>
+
+  <!-- TECLADO (igual ao print) -->
+  <section class="keypad">
+    <button data-k="C" class="c">C</button>
+    <button data-k="7">7</button>
+    <button data-k="8">8</button>
+    <button data-k="9">9</button>
+
+    <button data-k="R" class="rotate">↺</button>
+    <button data-k="4">4</button>
+    <button data-k="5">5</button>
+    <button data-k="6">6</button>
+
+    <button data-k="OP" class="ops">+ − × ÷</button>
+    <button data-k="1">1</button>
+    <button data-k="2">2</button>
+    <button data-k="3">3</button>
+
+    <button data-k="0" class="wide">0</button>
+    <button data-k=",">,</button>
+    <button data-k="B" class="bk">⌫</button>
+  </section>
+
+  <!-- NAV INFERIOR -->
+  <nav class="bottom">
+    <button class="active">Conversor</button>
+    <button>Gráficos</button>
+    <button>Scanner de preço</button>
+    <button>Minha taxa</button>
+  </nav>
+
+  <!-- MENU LATERAL -->
+  <aside id="drawer" class="drawer" aria-hidden="true">
+    <ul>
+      <li>Widgets</li>
+      <li>Configurações</li>
+      <li>Temas</li>
+      <li>Enviar a opinião</li>
+      <li>Taxas de câmbio</li>
+    </ul>
+  </aside>
+
+  <script src="./app.js"></script>
+</body>
+</html>

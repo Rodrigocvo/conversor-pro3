@@ -1,0 +1,45 @@
+
+:root{
+  --bg:#121416; --surface:#191c20; --muted:#9aa6b7; --text:#e8edf4; --primary:#2e8aff; --accent:#ff8a00; --danger:#ff6b6b;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,Segoe UI,Roboto,Ubuntu,sans-serif}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:#0f1114;border-bottom:1px solid #1f2430}
+.topbar h1{margin:0;font-size:16px;letter-spacing:.4px}
+.icon-btn{background:transparent;border:0;color:#b2becf;font-size:18px}
+.updated{padding:6px 14px;color:var(--muted);font-size:12px}
+
+.base-row{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#202838;border:1px solid #2a3344;margin:8px 12px;padding:10px;border-radius:8px}
+.base-row .left{display:flex;align-items:center;gap:10px}
+.flag{width:28px;height:auto;border-radius:3px}
+.crypto{width:22px;height:22px}
+.code{display:flex;align-items:center;gap:6px}
+.code .label{font-weight:700}
+.code .arrow{opacity:.6}
+.base-row input{width:110px;padding:8px 6px;border-radius:6px;border:1px solid #314056;background:#2a3344;color:#fff;font-size:16px;text-align:right}
+
+.list{padding:0 10px 96px 10px}
+.row{display:flex;align-items:center;gap:10px;justify-content:space-between;background:#0f141c;border:1px solid #1f2735;margin:8px 2px;padding:10px;border-radius:10px}
+.row .left{display:flex;align-items:center;gap:10px}
+.row .value{margin-left:auto;font-weight:700}
+.row .spark{background:transparent;border:0;color:#8aa4ff}
+
+.add-btn{display:flex;align-items:center;gap:10px;background:#1a2130;border:1px dashed #33425a;color:#b5c1d8;padding:10px;border-radius:8px;margin:8px 2px}
+.add-btn .plus{font-size:18px}
+
+.keypad{position:fixed;left:0;right:0;bottom:52px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:10px;background:#0f1114;border-top:1px solid #1f2430}
+.keypad button{height:54px;border-radius:12px;border:1px solid #263245;background:#1a2130;color:#eaf0f8;font-size:18px}
+.keypad .c{background:#2a1113;border-color:#452126;color:#ff8080}
+.keypad .rotate{color:#7fb1ff}
+.keypad .ops{color:#ffa452}
+.keypad .wide{grid-column:span 2}
+.keypad .bk{color:#c4cde0}
+
+.bottom{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:6px 0;background:#0f1114;border-top:1px solid #1f2430}
+.bottom button{background:transparent;border:0;color:#7c8aa1}
+.bottom .active{color:#8ab4ff}
+
+.drawer{position:fixed;inset:0 0 0 auto;width:300px;background:#1a1d22;border-left:1px solid #1f2430;padding:16px;transform:translateX(100%);transition:.2s;z-index:20}
+.drawer.open{transform:none}
+.drawer ul{list-style:none;margin:0;padding:0}
+.drawer li{padding:10px 6px;color:#cfd6e4}
